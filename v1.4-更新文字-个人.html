@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WorldQuant Foundry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,700;0,800;0,900;1,800&family=Space+Mono:wght@400;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Cursor blink while typing */
+    .hero__line.typing::after {
+      content: '_';
+      display: inline-block;
+      opacity: 1;
+      animation: cursor-blink 0.55s step-end infinite;
+      font-weight: 900;
+      margin-left: 2px;
+    }
+    @keyframes cursor-blink {
+      0%, 100% { opacity: 1; }
+      50%       { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ════════════════════════════════ NAV ════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <div class="nav__hero-state" id="nav-hero">
+      <div class="nav__logo-hero">
+        <span class="logo-word logo-word--bold">PROFILE</span>
+      </div>
+      <div class="nav__links-hero">
+        <a href="#insights">ABOUT</a>
+        <a href="#why">CONTENT</a>
+        <a href="#partners">CONTACT</a>
+      </div>
+    </div>
+    <div class="nav__pill-state" id="nav-pill">
+      <div class="nav__pill-inner">
+        <div class="nav__pill-logo">
+          <img src="icon.png" width="24" height="24" alt="logo" style="display:block;object-fit:contain;">
+        </div>
+        <a href="#insights">ABOUT</a>
+        <a href="#why">CONTENT</a>
+        <a href="#partners">CONTACT</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════════════════════ SCREEN 1 · HERO ════════════════════ -->
+  <section class="hero" id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero__text-left">
+      <div class="hero__line hero__line--1"></div>
+      <div class="hero__line hero__line--2"></div>
+    </div>
+    <div class="hero__text-right">
+      <div class="hero__line hero__line--3"></div>
+      <div class="hero__line hero__line--4"></div>
+    </div>
+    <div class="hero__bottom-left">
+      <a href="mailto:yfcorenavy@gmail.com" class="bracket-btn bracket-btn--white">CONTACT</a>
+    </div>
+    <div class="hero__bottom-right">
+      <p class="hero__desc">WORLDQUANT FOUNDRY IS A VENTURE LAB THAT EMPOWERS BREAKTHROUGH<br>FOUNDERS TO PULL THE FUTURE FORWARD. CAPITAL. CONNECTIONS.<br>MENTORSHIP. FULL-STACK SUPPORT. WE DELIVER MORE THAN RESOURCES—WE<br>CREATE THE INFRASTRUCTURE FOR SCALE.</p>
+      <div class="hero__logo-mark">
+        <img src="icon.png" width="60" height="60" alt="logo" style="display:block;object-fit:contain;">
+      </div>
+    </div>
+  </section>
+  <!-- ════════════════════ SCREEN 2 · INVESTORS ════════════════════ -->
+  <section class="section-dark investors" id="insights">
+    <canvas id="investors-canvas"></canvas>
+    <div class="investors__left">
+      <p class="label label--muted">UI UE VI设计 项目管理</p>
+      <h2 class="investors__heading">姚斐<br><br>18850078851</h2>
+      <div class="investors__rule"></div>
+      <p class="investors__body">福州大学211 视觉传达设计专业。Z世代青年、高效协作、自主学习、ESFJ、责任心强，追求卓越，高效持续学习。</p>
+      <a href="mailto:yfcorenavy@gmail.com" class="bracket-btn bracket-btn--white">CONTACT</a>
+    </div>
+    <div class="investors__right">
+      <div class="investor-card investor-card--teal">
+        <div class="investor-card__top">
+          <h3>2025至今<br>江苏BFC体育科技公司</h3>
+          <svg class="investor-card__icon" viewBox="0 0 32 32" fill="none">
+            <path d="M6 16 L13 23 L26 9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="investor-card__rule"></div>
+        <span class="investor-card__num">UI UE设计 + 产品经理</span>
+        <div class="investor-card__rule"></div>
+        <p>负责体育赛事活动小程序从0-1搭建，界面视觉交互+全流程参与推进改版。</p>
+      </div>
+      <div class="investor-card investor-card--orange">
+        <div class="investor-card__top">
+          <h3>2019-2025<br>上海纹虎有限公司   </h3>
+          <svg class="investor-card__icon" viewBox="0 0 32 32" fill="none">
+            <circle cx="8" cy="16" r="3" fill="currentColor"/>
+            <circle cx="16" cy="16" r="3" fill="currentColor"/>
+            <circle cx="24" cy="16" r="3" fill="currentColor"/>
+            <line x1="11" y1="16" x2="13" y2="16" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="19" y1="16" x2="21" y2="16" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="investor-card__rule"></div>
+        <span class="investor-card__num">UI UE设计 + 项目管理</span>
+        <div class="investor-card__rule"></div>
+        <p>作为核心成员参与网络安全工具 App 从产品策划到落地的全链路设计并根据后期数据跟踪反馈持续优化, 包含企业Web、Mac/Win/浏览器插件、交互视觉、品牌、运营、后台管理系统设计, 同时负责排期管理, 不断跟进项目进度。</p>
+      </div>
+      <div class="investor-card investor-card--white">
+        <div class="investor-card__top">
+          <h3>2018-2019<br>厦门奥创有限公司</h3>
+          <svg class="investor-card__icon" viewBox="0 0 32 32" fill="none">
+            <circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="22" cy="22" r="4" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="14" y1="14" x2="18" y2="18" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="22" y1="10" x2="18" y2="14" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="investor-card__rule"></div>
+        <span class="investor-card__num">UI UE设计师</span>
+        <div class="investor-card__rule"></div>
+        <p> 配合团队一同建立并参与项目: 智能化招聘 App / 简化影院票务平台 App / Live现场互动平台 App , 参与全流程的UI及体验设计。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════ SCREEN 3 · ETHOS + PILLARS ════════════════════ -->
+  <section class="section-light ethos" id="why">
+    <div class="ethos__header">
+      <div class="ethos__header-left">
+        <p class="label">CAREER</p>
+        <h2 class="display-heading">CONTENT<br></h2>
+      </div>
+      <div class="ethos__header-right">
+        <p class="ethos__body">我持续关注行业前沿与设计趋势，善于复盘总结并快速学习新技术，能够适应行业变化；注重细节与沟通，推动设计方案高效落地。具备团队协作、项目管理与需求分析能力，能够从用户与业务视角出发，提出可落地的设计方案，持续提升用户体验。</p>
+        <a href="mailto:yfcorenavy@gmail.com" class="bracket-btn bracket-btn--dark">CONTACT</a>
+      </div>
+    </div>
+
+    <div class="pillars">
+      <div class="pillar pillar--black">
+        <h3 class="pillar__title">企业官网、品牌构建、后台管理系统<br></h3>
+        <div class="pillar__img"></div>
+        <div class="pillar__footer">
+          <span class="pillar__num">海外App Web B&C端</span>
+          <p class="pillar__text">负责企业网络加速与数据安全解决方案官网的整体更新，包括页面优化、功能改进、用户体验设计及内容迭代，提升访问效率与用户转化率。
+            用户研究/信息架构/视觉设计/后台系统</p>
+        </div>
+      </div>
+      <div class="pillar pillar--teal">
+        <h3 class="pillar__title">体育赛事小程序<br>APP设计</h3>
+        <div class="pillar__img"></div>
+        <div class="pillar__footer">
+          <span class="pillar__num">微信小程序</span>
+          <p class="pillar__text"> 面向赛事活动，提供报名、购票、观赛、互动等功能，提升用户参与度和体验。</p>
+        </div>
+      </div>
+      <div class="pillar pillar--orange">
+        <h3 class="pillar__title">网络安全工具设计<br>全球版</h3>
+        <div class="pillar__img"></div>
+        <div class="pillar__footer">
+          <span class="pillar__num">App / Landing Page</span>
+          <p class="pillar__text">一款全球性的网络安全工具，致力于保护用户互联网的隐私和安全。提供高效、稳定的网络连接，确保数据传输的加密和匿名性。通过一键连接功能，帮助用户避免网络攻击、保护个人信息，同时支持各种设备的使用，满足全球范围内用户的需求，是一款专业级别的网络安全工具。</p>
+        </div>
+      </div>
+      <div class="pillar pillar--light">
+        <h3 class="pillar__title pillar__title--dark">原创、摄影、插画、音乐</h3>
+        <div class="pillar__img"></div>
+        <div class="pillar__footer">
+          <span class="pillar__num pillar__num--dark">设计自营 / 摄影师 / 贝斯手</span>
+          <p class="pillar__text pillar__text--dark">作为一名具有跨领域能力的斜杠青年，我在影像、绘画与声音中寻找更自由的表达方式，也尝试让这些创作以商品形式被看见与流动。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════ LAST · PARTNERS ════════════════════ -->
+  <section class="section-dark partners" id="partners">
+    <canvas id="partners-canvas"></canvas>
+    <div class="partners__content">
+      <p class="label label--muted">PARTNERS</p>
+      <h2 class="partners__heading"> 期待加入<br>一起创造更优产品体验</h2>
+      <div class="partners__rule"></div>
+      <p class="partners__body">Phone: 18850078851
+        Email: yfcorenavy@gmail.com VX: corenavy
+        Base: Wuxi, Jiangsu</p>
+      <a href="mailto:yfcorenavy@gmail.com" class="bracket-btn bracket-btn--white">PARTNER WITH ME</a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+
+  <!-- ════════ HERO TYPEWRITER ANIMATION ════════ -->
+  <script>
+  (function () {
+    // Lines to type: [element, full text, start delay ms]
+    const LINES = [
+      { el: document.querySelector('.hero__line--1'), text: 'INSIGHT THINK', startDelay: 200  },
+      { el: document.querySelector('.hero__line--2'), text: 'UI/UE',              startDelay: null  }, // after line 1
+      { el: document.querySelector('.hero__line--3'), text: 'STRATEGY',          startDelay: 500  },
+      { el: document.querySelector('.hero__line--4'), text: 'DESIGN SOLVE',    startDelay: null  }, // after line 3
+    ];
+
+    // Base char interval — 80s mechanical feel with slight random jitter
+    const BASE_MS  = 68;
+    const JITTER   = 22;   // ±ms randomness per keystroke
+    const GAP_MS   = 120;  // pause between line 1→2 and 3→4
+
+    function charDelay() {
+      return BASE_MS + (Math.random() * JITTER * 2 - JITTER);
+    }
+
+    // Type a single element, call onDone when finished
+    function typeEl(el, text, onDone) {
+      el.classList.add('typing');
+      el.textContent = '';
+      let i = 0;
+
+      function next() {
+        i++;
+        el.textContent = text.slice(0, i);
+        if (i < text.length) {
+          setTimeout(next, charDelay());
+        } else {
+          el.classList.remove('typing');
+          if (onDone) onDone();
+        }
+      }
+      setTimeout(next, charDelay());
+    }
+
+    // Left block: line 1 → line 2
+    function runLeft() {
+      const l1 = LINES[0], l2 = LINES[1];
+      typeEl(l1.el, l1.text, function () {
+        setTimeout(function () {
+          typeEl(l2.el, l2.text, null);
+        }, GAP_MS);
+      });
+    }
+
+    // Right block: line 3 → line 4
+    function runRight() {
+      const l3 = LINES[2], l4 = LINES[3];
+      typeEl(l3.el, l3.text, function () {
+        setTimeout(function () {
+          typeEl(l4.el, l4.text, null);
+        }, GAP_MS);
+      });
+    }
+
+    // Kick off both blocks with their independent start delays
+    setTimeout(runLeft,  LINES[0].startDelay);
+    setTimeout(runRight, LINES[2].startDelay);
+  })();
+  </script>
+
+</body>
+</html>

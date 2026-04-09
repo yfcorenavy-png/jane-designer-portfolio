@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>原创、摄影、插画、音乐</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #0d0d0d; color: #fff; font-family: 'Space Mono', monospace, sans-serif; min-height: 100vh; }
+
+    .page-header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      padding: 24px 40px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      background: linear-gradient(to bottom, rgba(13,13,13,0.95), transparent);
+      z-index: 100;
+    }
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .back-btn:hover { color: #fff; }
+    .back-btn svg { width: 16px; height: 16px; }
+    .page-title {
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+    }
+
+    .gallery {
+      padding: 100px 40px 80px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    .gallery img {
+      width: 100%;
+      display: block;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 768px) {
+      .page-header { padding: 20px 24px; }
+      .gallery { padding: 80px 24px 60px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="page-header">
+    <a href="v1.6-加跳转-个人.html#why" class="back-btn">
+      <svg viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      BACK
+    </a>
+    <span class="page-title">原创、摄影、插画、音乐</span>
+  </header>
+
+  <div class="gallery">
+    <img src="assets/zpj-04.png" alt="原创、摄影、插画、音乐">
+  </div>
+
+</body>
+</html>
